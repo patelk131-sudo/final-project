@@ -5,3 +5,6 @@ build/
 .vscode/
 *.iml
 .DS_Store
+target/
+build/
+.gradle/
